@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiny Dino · Megha Suresh</title>
+<style>
+  :root{color-scheme:dark;background:#160f1d;color:#ffe8f4;font:13px ui-monospace,monospace}
+  *{box-sizing:border-box}
+  body{min-height:100dvh;margin:0;padding:12px;display:grid;place-items:center}
+  main{width:min(100%,360px)}
+  header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+  h1{margin:0;font-size:18px;letter-spacing:-.05em}
+  #score{color:#f8bbd0}
+  canvas{width:100%;height:auto;display:block;image-rendering:pixelated;background:#25162d;border:1px solid #a4598c}
+  .controls{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+  p{margin:0;line-height:1.4}
+  button{min-height:40px;background:#f3a2cf;color:#25162d;border:0;padding:6px 12px;font:700 13px ui-monospace,monospace;cursor:pointer;touch-action:manipulation}
+  button:focus-visible,a:focus-visible{outline:2px solid #8ef1ab;outline-offset:3px}
+  a{display:inline-block;margin-top:10px;color:#f1adc9}
+</style>
+<main>
+  <header><h1>Tiny Dino</h1><output id="score">Score 0</output></header>
+  <canvas id="track" width="360" height="100" role="img" aria-label="A green pixel dino runs across a pink track"></canvas>
+  <div class="controls">
+    <p id="status" role="status">Space or ↑ to jump.</p>
+    <button id="jump" type="button">Jump ↑</button>
+  </div>
+  <a href="https://github.com/Meghaa-sys">← Back to GitHub</a>
+</main>
+<script>
+'use strict';
+const canvas = document.querySelector('#track');
+const ctx = canvas.getContext('2d');
+const status = document.querySelector('#status');
+const scoreLabel = document.querySelector('#score');
+const jumpButton = document.querySelector('#jump');
+const sprite = [
+  '.....####.',
+  '.....##.##',
+  '.....#####',
+  '#...####..',
+  '########..',
+  '.######...',
+  '..##.#....'
+];
+const ground = 81, x = 33, jumpSpeed = -213, gravity = 570;
+let state = 'ready', height = 0, velocity = 0, score = 0, distance = 0;
+let barriers = [{x: 220, w: 10, h: 16}];
+let last = 0;
+
+function rect(x,y,w,h,color) {
+  ctx.fillStyle = color;
+  ctx.fillRect(Math.round(x),Math.round(y),w,h);
+}
+function draw() {
+  rect(0,0,360,100,'#25162d');
+  rect(0,ground,360,2,'#b471a2');
+  for (let i=0;i<12;i++) rect(((i*37-distance/2)%370+370)%370,90+(i%2)*2,9,2,'#643d64');
+  const top = ground - 14 + height;
+  sprite.forEach((row,r) => [...row].forEach((pixel,c) => {
+    if (pixel === '#') rect(x+c*2,top+r*2,2,2,r<3?'#aaf7ac':'#70d992');
+  }));
+  barriers.forEach(obstacle => {
+    rect(obstacle.x,ground-obstacle.h,obstacle.w,obstacle.h,'#ec80b0');
+    rect(obstacle.x,ground-obstacle.h,obstacle.w,3,'#ffd1e9');
+  });
+}
+function jump() {
+  if (state !== 'running') {
+    state = 'running';
+    height = velocity = score = distance = 0;
+    barriers = [{x:220,w:10,h:16}];
+    scoreLabel.textContent = 'Score 0';
+    status.textContent = 'Jump over the pink blocks.';
+    jumpButton.textContent = 'Jump ↑';
+  }
+  if (height === 0) velocity = jumpSpeed;
+}
+function update(dt) {
+  if (state !== 'running') return;
+  const speed = Math.min(215,125+score*9);
+  distance += speed*dt;
+  velocity += gravity*dt;
+  height += velocity*dt;
+  if (height >= 0) height = velocity = 0;
+  for (const obstacle of barriers) {
+    obstacle.x -= speed*dt;
+    if (x+18 > obstacle.x && x+3 < obstacle.x+obstacle.w && ground+height-1 > ground-obstacle.h) {
+      state = 'over';
+      status.textContent = 'Game over. Press ↑ to try again.';
+      jumpButton.textContent = 'Retry ↑';
+      return;
+    }
+    if (!obstacle.passed && obstacle.x+obstacle.w < x) {
+      obstacle.passed = true;
+      scoreLabel.textContent = 'Score '+ ++score;
+    }
+  }
+  barriers = barriers.filter(obstacle => obstacle.x+obstacle.w > 0);
+  if (!barriers.length || barriers.at(-1).x < 173) {
+    barriers.push({x:360+Math.random()*38,w:9+Math.floor(Math.random()*6),h:12+Math.floor(Math.random()*9)});
+  }
+}
+function frame(now) {
+  const dt = last ? Math.min((now-last)/1000,1/30) : 0;
+  last = now;
+  update(dt);
+  draw();
+  requestAnimationFrame(frame);
+}
+jumpButton.addEventListener('click',jump);
+canvas.addEventListener('click',jump);
+document.addEventListener('keydown',event => {
+  if (event.altKey || event.ctrlKey || event.metaKey) return;
+  if (event.key === 'ArrowUp' || (event.code === 'Space' && !event.target.closest('button,a'))) {
+    event.preventDefault();
+    if (!event.repeat) jump();
+  }
+});
+requestAnimationFrame(frame);
+</script>
+</html>
