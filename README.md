@@ -136,7 +136,7 @@ you want to display into the Connect paragraph above.
 -->
 
 <p align="center">
-  <a href="https://meghaa-sys.github.io/Meghaa-sys/dino/">
-    <img src="./tiny-dino-footer.gif" width="280" alt="Play Tiny Dino. Press Up Arrow or Space to jump.">
+  <a href="https://meghaa-sys.github.io/new-readme/">
+    <img src="./tiny-dino-footer%20%281%29.gif" width="280" alt="Play Tiny Dino">
   </a>
 </p>
