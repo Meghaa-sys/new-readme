@@ -115,9 +115,7 @@
   <img width="560" alt="Megha's GitHub contribution streak" src="https://streak-stats.demolab.com?user=Meghaa-sys&amp;background=211621&amp;border=EF93C4&amp;stroke=EF93C4&amp;ring=FF69B4&amp;fire=FF69B4&amp;currStreakNum=F8BBD0&amp;currStreakLabel=EF93C4&amp;sideNums=F8BBD0&amp;sideLabels=F8BBD0&amp;dates=EF93C4&amp;border_radius=12">
 </p>
 
-<p align="center">
-  <img width="100%" alt="Megha's recent GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Meghaa-sys&amp;bg_color=211621&amp;color=F8BBD0&amp;line=EF93C4&amp;point=FF69B4&amp;area=true&amp;area_color=FF69B4&amp;hide_border=true">
-</p>
+
 
 <h2 align="center">Connect</h2>
 
