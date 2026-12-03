@@ -82,15 +82,29 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3>🌊 KadalYatri</h3>
-      <p>A Kerala coastal dashboard prototype for vessel safety, shoreline erosion monitoring, and fish market information.</p>
-      <p><strong>Next.js · TypeScript · Leaflet</strong></p>
-      <a href="https://github.com/Meghaa-sys/kadalyatri">View repository ↗</a>
+      <p><strong>IoT · Fisher Safety</strong></p>
+      <p>An IoT safety device for fishermen, paired with a web dashboard for emergency alerts.</p>
+      <p><a href="https://github.com/Meghaa-sys/kadalyatri">View repository ↗</a></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <h3>📡 CUSAFE</h3>
-      <p>A campus safety project that uses IoT sensors to send real-time emergency alerts.</p>
-      <p><strong>Arduino · React · WebSockets</strong></p>
-      <a href="https://github.com/Meghaa-sys/CUSAFE">View repository ↗</a>
+      <h3>💬 Varta</h3>
+      <p><strong>AI · Chat App</strong></p>
+      <p>An AI chat application with a conversational interface for asking questions and getting responses.</p>
+      <p><a href="https://github.com/Meghaa-sys/varta">View repository ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>⚡ CircuitVerse</h3>
+      <p><strong>Frontend Design · Web UI</strong></p>
+      <p>A frontend design project that showcases my work on web layouts and interface styling.</p>
+      <p><a href="https://github.com/Meghaa-sys/circuit-verse-cass">View repository ↗</a></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>🎮 Uri Adi</h3>
+      <p><strong>VR · Game Development</strong></p>
+      <p>A virtual reality game inspired by the traditional Uri Adi pot-breaking game.</p>
+      <p><a href="https://github.com/Meghaa-sys/uri-adi">View repository ↗</a></p>
     </td>
   </tr>
 </table>
