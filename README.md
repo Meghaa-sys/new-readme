@@ -138,5 +138,7 @@ you want to display into the Connect paragraph above.
 -->
 
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FF69B4,50:EF93C4,100:F8BBD0&amp;height=110&amp;section=footer">
+  <a href="https://meghaa-sys.github.io/Meghaa-sys/dino/">
+    <img src="./tiny-dino-footer.gif" width="280" alt="Play Tiny Dino. Press Up Arrow or Space to jump.">
+  </a>
 </p>
