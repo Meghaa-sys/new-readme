@@ -38,23 +38,34 @@
     </td>
   </tr>
 </table>
-
 <h2 align="center">Tech Stack</h2>
 
-<p align="center"><strong>Frontend</strong></p>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs&amp;theme=dark">
-    <img alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, and Three.js" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs&amp;theme=light">
-  </picture>
+  <img width="42" alt="HTML" src="https://skillicons.dev/icons?i=html">
+  <img width="42" alt="CSS" src="https://skillicons.dev/icons?i=css">
+  <img width="42" alt="JavaScript" src="https://skillicons.dev/icons?i=js">
+  <img width="42" alt="TypeScript" src="https://skillicons.dev/icons?i=ts">
+  <img width="42" alt="React" src="https://skillicons.dev/icons?i=react">
+  <img width="42" alt="Next.js" src="https://skillicons.dev/icons?i=nextjs">
+  <img width="42" alt="Tailwind CSS" src="https://skillicons.dev/icons?i=tailwind">
+  <img width="42" alt="Three.js" src="https://skillicons.dev/icons?i=threejs">
 </p>
 
-<p align="center"><strong>Backend &amp; Databases</strong></p>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,python,fastapi,supabase,postgres&amp;theme=dark">
-    <img alt="Node.js, Python, FastAPI, Supabase, and PostgreSQL" src="https://skillicons.dev/icons?i=nodejs,python,fastapi,supabase,postgres&amp;theme=light">
-  </picture>
+  <img width="42" alt="Node.js" src="https://skillicons.dev/icons?i=nodejs">
+  <img width="42" alt="Python" src="https://skillicons.dev/icons?i=py">
+  <img width="42" alt="FastAPI" src="https://skillicons.dev/icons?i=fastapi">
+  <img width="42" alt="Supabase" src="https://skillicons.dev/icons?i=supabase">
+  <img width="42" alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres">
+</p>
+
+<p align="center">
+  <img width="42" alt="OpenCV" src="https://skillicons.dev/icons?i=opencv">
+  <img width="42" alt="Arduino" src="https://skillicons.dev/icons?i=arduino">
+  <img width="42" alt="Raspberry Pi" src="https://skillicons.dev/icons?i=raspberrypi">
+  <img width="42" alt="C++" src="https://skillicons.dev/icons?i=cpp">
+  <img width="42" alt="Git" src="https://skillicons.dev/icons?i=git">
+  <img width="42" alt="GitHub" src="https://skillicons.dev/icons?i=github">
 </p>
 
 <p align="center"><strong>Computer Vision, Hardware &amp; Tools</strong></p>
