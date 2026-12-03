@@ -1,1 +1,117 @@
-# new-readme
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:291C30,55:8E3E73,100:FF69B4&amp;height=155&amp;section=header">
+    <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:F8BBD0,55:EF93C4,100:FF69B4&amp;height=155&amp;section=header">
+  </picture>
+</p>
+
+<h1 align="center">Hey there, I'm Megha Suresh 👋</h1>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=EF93C4&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Web+Developer;B.Tech+IT+Student+%40+CUSAT;Building+with+AI+%26+IoT">
+    <img width="520" alt="Web developer, B.Tech IT student at CUSAT, building with AI and IoT" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;pause=1000&amp;color=A62968&amp;center=true&amp;vCenter=true&amp;width=520&amp;lines=Web+Developer;B.Tech+IT+Student+%40+CUSAT;Building+with+AI+%26+IoT">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Meghaa-sys?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/Meghaa-sys?style=flat-square&amp;label=Followers&amp;labelColor=352238&amp;color=EF93C4"></a>
+  <a href="https://github.com/Meghaa-sys?tab=repositories"><img alt="Stars earned on GitHub repositories" src="https://img.shields.io/github/stars/Meghaa-sys?style=flat-square&amp;label=Stars%20earned&amp;labelColor=352238&amp;color=F8BBD0"></a>
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Meghaa-sys&amp;label=Profile%20views&amp;color=FF69B4&amp;style=flat-square">
+</p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Meghaa-sys/new-readme/main/green-snake.gif" alt="Green pixel snake entering from the left and eating dots as it moves across the screen">
+</p>
+
+<h2 align="center">About Me</h2>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="65%" valign="middle">
+      <p>I'm a third-year <strong>B.Tech Information Technology</strong> student at <strong>CUSAT</strong> and a web developer based in Kerala, India.</p>
+      <p>I enjoy designing web interfaces and building projects that connect software with the physical world. My work includes coastal dashboards, IoT safety systems, and computer vision projects.</p>
+      <p><a href="https://megha-portfolio-one.vercel.app"><strong>Visit my portfolio ↗</strong></a></p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img width="160" alt="Megha Suresh's GitHub avatar" src="https://avatars.githubusercontent.com/u/181817628?v=4">
+    </td>
+  </tr>
+</table>
+
+<h2 align="center">Tech Stack</h2>
+
+<p align="center"><strong>Frontend</strong></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs&amp;theme=dark">
+    <img alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, and Three.js" src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,threejs&amp;theme=light">
+  </picture>
+</p>
+
+<p align="center"><strong>Backend &amp; Databases</strong></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,python,fastapi,supabase,postgres&amp;theme=dark">
+    <img alt="Node.js, Python, FastAPI, Supabase, and PostgreSQL" src="https://skillicons.dev/icons?i=nodejs,python,fastapi,supabase,postgres&amp;theme=light">
+  </picture>
+</p>
+
+<p align="center"><strong>Computer Vision, Hardware &amp; Tools</strong></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=opencv,arduino,raspberrypi,cpp,git,github&amp;theme=dark">
+    <img alt="OpenCV, Arduino, Raspberry Pi, C++, Git, and GitHub" src="https://skillicons.dev/icons?i=opencv,arduino,raspberrypi,cpp,git,github&amp;theme=light">
+  </picture>
+</p>
+
+<h2 align="center">Featured Projects</h2>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>🌊 KadalYatri</h3>
+      <p>A Kerala coastal dashboard prototype for vessel safety, shoreline erosion monitoring, and fish market information.</p>
+      <p><strong>Next.js · TypeScript · Leaflet</strong></p>
+      <a href="https://github.com/Meghaa-sys/kadalyatri">View repository ↗</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>📡 CUSAFE</h3>
+      <p>A campus safety project that uses IoT sensors to send real-time emergency alerts.</p>
+      <p><strong>Arduino · React · WebSockets</strong></p>
+      <a href="https://github.com/Meghaa-sys/CUSAFE">View repository ↗</a>
+    </td>
+  </tr>
+</table>
+
+<h2 align="center">GitHub Activity</h2>
+
+<p align="center">
+  <img width="560" alt="Megha's GitHub contribution streak" src="https://streak-stats.demolab.com?user=Meghaa-sys&amp;background=211621&amp;border=EF93C4&amp;stroke=EF93C4&amp;ring=FF69B4&amp;fire=FF69B4&amp;currStreakNum=F8BBD0&amp;currStreakLabel=EF93C4&amp;sideNums=F8BBD0&amp;sideLabels=F8BBD0&amp;dates=EF93C4&amp;border_radius=12">
+</p>
+
+<p align="center">
+  <img width="100%" alt="Megha's recent GitHub contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=Meghaa-sys&amp;bg_color=211621&amp;color=F8BBD0&amp;line=EF93C4&amp;point=FF69B4&amp;area=true&amp;area_color=FF69B4&amp;hide_border=true">
+</p>
+
+<h2 align="center">Connect</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/megha-suresh-a9a815329"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-A62968?style=for-the-badge"></a>
+  <a href="https://megha-portfolio-one.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-A62968?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+  <a href="mailto:meghasuresh.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-A62968?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
+</p>
+
+<!--
+Replace the placeholders with your public handles, then move the badges
+you want to display into the Connect paragraph above.
+
+<a href="https://x.com/[YOUR_X_HANDLE]"><img alt="X" src="https://img.shields.io/badge/X-A62968?style=for-the-badge&amp;logo=x&amp;logoColor=white"></a>
+<a href="https://www.instagram.com/[YOUR_INSTAGRAM_HANDLE]/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-A62968?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a>
+<a href="https://www.tiktok.com/@[YOUR_TIKTOK_HANDLE]"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-A62968?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white"></a>
+<a href="https://www.youtube.com/@[YOUR_YOUTUBE_HANDLE]"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-A62968?style=for-the-badge&amp;logo=youtube&amp;logoColor=white"></a>
+-->
+
+<p align="center">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FF69B4,50:EF93C4,100:F8BBD0&amp;height=110&amp;section=footer">
+</p>
